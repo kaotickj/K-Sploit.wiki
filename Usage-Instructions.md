@@ -1,6 +1,6 @@
 # Usage Instructions
 - [Home](Home)
-- [Installation Instructions](Installation-Instructions)
+- [Installation Instructions](Installation)
 ## Shells
 
 Use the shells menu to quickly and easily craft shell code and scripts. Choose from Bash, PERL, Ruby, PHP, Python, and Netcat options.
