@@ -18,11 +18,11 @@ cd K-Sploit
 
 # Make the script executable
 ```
-chmod +x KSploit.sh
+chmod +x ksploit.sh
 ```
 # Run the script
 ```
-./KSploit.sh
+./ksploit.sh
 ```
 # (Optional) Add K-Sploit directory to PATH
 ```
