@@ -2,8 +2,18 @@
 - [Installation Instructions](Installation)
 
 # Using KSploit
+1. YOU MUST HAVE METASPLOIT FRAMEWORK INSTALLED TO USE THIS SCRIPT!!!
+   (see https://github.com/rapid7/metasploit-framework)
+
+2. CHECK YOU HAVE METASPLOIT FRAMEWORK INSTALLED BEFORE YOU TRY TO USE THIS SCRIPT:
+```
+msfconsole --version
+```
+You should get a result indicating which msf version is installed: if not, see step 1.
+
 
 ![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-splash.png)
+
 
 - Press `enter` to continue
 
@@ -35,6 +45,7 @@
 
 - KSploit will create and save the listener script and then start the listener in msfconsole
 
+![KSploit Listeners Menu Windows Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-listening.png)
 
 
 ### Linux Listeners
