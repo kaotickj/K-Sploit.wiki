@@ -65,7 +65,7 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![KSploit Listeners Menu Linux Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-listening.png)
 
-### OSX Listeners
+### OSX Reverse TCP Listener
 - Press `3` to craft and deploy an OSX Meterpreter Reverse TCP listener
 - Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
 
