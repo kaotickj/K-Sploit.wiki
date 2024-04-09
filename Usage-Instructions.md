@@ -1,6 +1,14 @@
-# Using KSploit
 - [Home](Home)
 - [Installation Instructions](Installation)
+
+# Using KSploit
+
+![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-splash.png)
+
+- Press `enter` to continue
+
+![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu.png)
+
 
 ## Listeners
 
@@ -8,7 +16,7 @@
 
 ![KSploit Listeners](https://kdgwebsolutions.com/assets/img/listeners-splash.png)
 
-- Press 'enter' to continue
+- Press `enter` to continue
 
 ![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu-1.png)
 
@@ -16,7 +24,7 @@
 
 - Press 1 to craft and start Windows Meterpreter Reverse tcp listener
 
-- Enter the attacker ip (probably the current adapter address(es) shown on screen)
+- Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
 
 ![KSploit Listeners Menu Windows](https://kdgwebsolutions.com/assets/img/listeners-menu-windows.png)
 
