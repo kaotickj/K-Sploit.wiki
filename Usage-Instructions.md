@@ -4,9 +4,39 @@
 
 ## Listeners
 
-Choose Option 1 to load the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
+- Choose Option 1 to load the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
 
-![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu.png)
+![KSploit Listeners](https://kdgwebsolutions.com/assets/img/listeners-splash.png)
+
+- Press 'enter' to continue
+
+![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu-1.png)
+
+### Windows Meterpreter Reverse TCP Listener
+
+- Press 1 to craft and start Windows Meterpreter Reverse tcp listener
+
+- Enter the attacker ip (probably the current adapter address(es) shown on screen)
+
+![KSploit Listeners Menu Windows](https://kdgwebsolutions.com/assets/img/listeners-menu-windows.png)
+
+- Enter the port to listen on (i.e. 4444)
+
+![KSploit Listeners Menu Windows](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-port.png)
+
+
+- KSploit will create and save the listener script and then start the listener in msfconsole
+
+
+
+### Linux Listeners
+
+### OSX Listeners
+
+### Bash Listeners
+
+### Netcat Listeners
+
 
 ## Shells
 
