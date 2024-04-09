@@ -1,6 +1,7 @@
 # KSploit
 ## Contents
 - [Installation Instructions](Installation)
+- [Usage Instructions](Usage-Instructions)
 
 ## Overview
 KSploit is a user-friendly control panel designed to facilitate various Metasploit tasks, including generating shells, payloads, and persistence scripts on the fly, starting listeners, and suggesting payloads and exploits. It requires the Metasploit framework to function properly.
