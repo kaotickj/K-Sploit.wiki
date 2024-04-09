@@ -16,11 +16,9 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-splash.png)
 
-
 - Press `enter` to continue
 
 ![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu.png)
-
 
 ## Listeners
 
@@ -44,11 +42,9 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![KSploit Listeners Menu Windows Port](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-port.png)
 
-
 - KSploit will create and save the listener script and then deploy the listener in msfconsole
 
 ![KSploit Listeners Menu Windows Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-listening.png)
-
 
 ### Linux Meterpreter Reverse TCP Listener
 - Press `2` to craft and deploy a Linux x64 Meterpreter Reverse TCP listener
@@ -60,13 +56,23 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![KSploit Listeners Menu Linux Port](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-port.png)
 
-
 - KSploit will create and save the listener script and then deploy the listener in msfconsole
 
 ![KSploit Listeners Menu Linux Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-listening.png)
 
 ### OSX Listeners
 - Press `3` to craft and deploy an OSX Meterpreter Reverse TCP listener
+- Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
+
+![KSploit Listeners Menu OSX](https://kdgwebsolutions.com/assets/img/listeners-menu-3.png)
+
+- Enter the port to listen on (i.e. `4444`)
+
+![KSploit Listeners Menu OSX Port](https://kdgwebsolutions.com/assets/img/listeners-menu-osx-port.png)
+
+- KSploit will create and save the listener script and then deploy the listener in msfconsole
+
+![KSploit Listeners Menu OSX Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-osx-listening.png)
 
 ### Bash Listeners
 - Press `4` to craft and deploy a Bash Reverse TCP listener
@@ -74,7 +80,6 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ### Netcat Listeners
 - Press `5` to craft and deploy a simple netcat listener
-
 
 ## Shells
 
