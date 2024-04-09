@@ -1,0 +1,28 @@
+# Usage Instructions
+- [Home](Home)
+- [Installation Instructions](Installation-Instructions)
+## Shells
+
+Use the shells menu to quickly and easily craft shell code and scripts. Choose from Bash, PERL, Ruby, PHP, Python, and Netcat options.
+
+![Language PYTHON](https://img.shields.io/badge/Language-Python-green) ![Language PHP](https://img.shields.io/badge/Language-PHP%208-green) ![Language Ruby](https://img.shields.io/badge/Language-Ruby-green) ![Language PERL](https://img.shields.io/badge/Language-PERL-green) ![SHELL BASH](https://img.shields.io/badge/SHELL-Bash-red) ![SHELL Netcat](https://img.shields.io/badge/SHELL-NETCAT-red)
+
+## Listeners
+
+Use the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
+
+## Payloads
+
+Use the payloads menu to quickly and easily craft Metasploit payloads for a wide variety of targets. Payload options for Meterpreter, Windows x86/x64, Linux x86/x64, Mac/OSX, Android, and Python.
+
+## Windows Executable Payload Injection
+
+Use the Windows executable injection menu to inject Metasploit payloads into Windows executables.
+
+### KSploit Mal-exe with Dialog
+![Dialog Error](https://kdgwebsolutions.com/assets/img/ksploit-with-dialog.png)
+
+### Consider Dialog Notice
+![Dialog Error](https://kdgwebsolutions.com/assets/img/ksploit-no-dialog.png)
+
+Relax, you didn't break it... it's not an error, it's a suggestion. If you would like a graphical interface to select files for injection, install "dialog" (https://pkg.kali.org/pkg/dialog). Otherwise, you can just type the full path to the exe you want to inject (i.e., /home/user/pre-mal-exes/putty.exe) and hit "enter".
