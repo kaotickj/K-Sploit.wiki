@@ -79,9 +79,8 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![KSploit Listeners Menu OSX Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-osx-listening.png)
 
-### Bash Listeners
-- Press `4` to craft and deploy a Bash Reverse TCP listener
-> In development, not working. Will address at a later date.
+### Android Reverse TCP Listener
+- Press `4` to craft and deploy a Android Reverse TCP listener
 
 ### Netcat Listeners
 - Press `5` to craft and deploy a simple netcat listener
