@@ -13,6 +13,11 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![MSFConsole Version](https://kdgwebsolutions.com/assets/img/msfconsole-version.png)
 
+- Run the script
+
+```
+./ksploit.sh
+```
 
 ![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-splash.png)
 
