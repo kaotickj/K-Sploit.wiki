@@ -12,6 +12,3 @@ KSploit is a user-friendly control panel designed to facilitate various Metasplo
 - Payloads: Craft Metasploit payloads for meterpreter, Windows x86/x64, Linux x86/x64, Mac/OSX, Android, and Python.
 - Windows Executable Payload Injection
 
-## Usage
-To use KSploit effectively, ensure you have the Metasploit framework installed. Follow the instructions in the documentation for setup and configuration.
-
