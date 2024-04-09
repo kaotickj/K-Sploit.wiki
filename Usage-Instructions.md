@@ -11,6 +11,8 @@ msfconsole --version
 ```
 You should get a result indicating which msf version is installed: if not, see step 1.
 
+![MSFConsole Version](https://kdgwebsolutions.com/assets/img/msfconsole-version.png)
+
 
 ![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-splash.png)
 
@@ -32,29 +34,46 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ### Windows Meterpreter Reverse TCP Listener
 
-- Press 1 to craft and start Windows Meterpreter Reverse tcp listener
+- Press `1` to craft and deploy a Windows x64 Meterpreter Reverse TCP listener
 
 - Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
 
 ![KSploit Listeners Menu Windows](https://kdgwebsolutions.com/assets/img/listeners-menu-windows.png)
 
-- Enter the port to listen on (i.e. 4444)
+- Enter the port to listen on (i.e. `4444`)
 
-![KSploit Listeners Menu Windows](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-port.png)
+![KSploit Listeners Menu Windows Port](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-port.png)
 
 
-- KSploit will create and save the listener script and then start the listener in msfconsole
+- KSploit will create and save the listener script and then deploy the listener in msfconsole
 
 ![KSploit Listeners Menu Windows Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-listening.png)
 
 
 ### Linux Listeners
+- Press `2` to craft and deploy a Linux x64 Meterpreter Reverse TCP listener
+- Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
+
+![KSploit Listeners Menu Linux](https://kdgwebsolutions.com/assets/img/listeners-menu-2.png)
+
+- Enter the port to listen on (i.e. `4444`)
+
+![KSploit Listeners Menu Linux Port](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-port.png)
+
+
+- KSploit will create and save the listener script and then deploy the listener in msfconsole
+
+![KSploit Listeners Menu Linux Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-listening.png)
 
 ### OSX Listeners
+- Press `3` to craft and deploy an OSX Meterpreter Reverse TCP listener
 
 ### Bash Listeners
+- Press `4` to craft and deploy a Bash Reverse TCP listener
+> In development, not working. Will address at a later date.
 
 ### Netcat Listeners
+- Press `5` to craft and deploy a simple netcat listener
 
 
 ## Shells
