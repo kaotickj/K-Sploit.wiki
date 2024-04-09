@@ -1,15 +1,18 @@
-# Usage Instructions
+# Using KSploit
 - [Home](Home)
 - [Installation Instructions](Installation)
+
+## Listeners
+
+Choose Option 1 to load the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
+
+![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu.png)
+
 ## Shells
 
 Use the shells menu to quickly and easily craft shell code and scripts. Choose from Bash, PERL, Ruby, PHP, Python, and Netcat options.
 
 ![Language PYTHON](https://img.shields.io/badge/Language-Python-green) ![Language PHP](https://img.shields.io/badge/Language-PHP%208-green) ![Language Ruby](https://img.shields.io/badge/Language-Ruby-green) ![Language PERL](https://img.shields.io/badge/Language-PERL-green) ![SHELL BASH](https://img.shields.io/badge/SHELL-Bash-red) ![SHELL Netcat](https://img.shields.io/badge/SHELL-NETCAT-red)
-
-## Listeners
-
-Use the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
 
 ## Payloads
 
