@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Usage Instructions](Usage-Instructions)
 
 # Install Metasploit framework
 ```
