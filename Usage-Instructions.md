@@ -32,7 +32,7 @@ chmod +x ksploit.sh
 
 ## Listeners
 
-- Choose Option 1 to load the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, Bash, Meterpreter, and Netcat listeners.
+- Choose Option 1 to load the listeners menu to craft and quickly deploy Metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, and Android listeners.
 
 ![KSploit Listeners](https://kdgwebsolutions.com/assets/img/listeners-splash.png)
 
