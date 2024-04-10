@@ -1,3 +1,4 @@
+### Table of Contents
 - [Home](Home)
 - [Installation Instructions](Installation)
 - [Usage Instructions](Usage-Instructions)
