@@ -3,7 +3,7 @@
 
 # Using KSploit
 1. YOU MUST HAVE METASPLOIT FRAMEWORK INSTALLED TO USE THIS SCRIPT!!!
-   (see https://github.com/rapid7/metasploit-framework)
+   (see https://github.com/rapid7/metasploit-framework for install instructions)
 
 2. If you don't know if you have metasploit installed, run:
 ```
@@ -95,6 +95,17 @@ source ~/.bashrc
 
 ### Android Reverse TCP Listener
 - Press `4` to craft and deploy a Android Reverse TCP listener
+- Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
+
+![KSploit Listeners Menu Android](https://kdgwebsolutions.com/assets/img/listeners-menu-4.png)
+
+- Enter the port to listen on (i.e. `4444`)
+
+![KSploit Listeners Menu Android Port](https://kdgwebsolutions.com/assets/img/listeners-menu-android-port.png)
+
+- KSploit will create and save the listener script and then deploy the listener in msfconsole
+
+![KSploit Listeners Menu Android Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-android-listening.png)
 
 
 ***
