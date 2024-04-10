@@ -37,12 +37,20 @@ source ~/.bashrc
 
 - Press `enter` to continue
 
-![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu.png)
+![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu-1.png)
 
 
 ***
+## Listeners
+- Press `1` to load the listeners menu to craft and quickly deploy metasploit listeners. Choose from Windows x86/x64, Linux x86/x64, Mac/OSX, and Android listeners.
 
+- Press `enter` to continue.
 
+![KSploit Listeners Splash Screen](https://kdgwebsolutions.com/assets/img/listeners-splash.png)
+
+- Choose an option from the Listeners Menu
+
+![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu.png)
 
 ***
 
