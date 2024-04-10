@@ -13,6 +13,11 @@ You should get a result indicating which msf version is installed: if not, see s
 
 ![MSFConsole Version](https://kdgwebsolutions.com/assets/img/msfconsole-version.png)
 
+- Set executable permission on the script (before first run only)
+```
+chmod +x ksploit.sh
+```
+
 - Run the script
 
 ```
