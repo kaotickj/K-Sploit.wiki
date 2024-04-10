@@ -1,5 +1,10 @@
 # Windows exe Payload Injection
 
+Use the windows executable injection menu to inject metasploit payloads into windows executables.
+- From the main menu, press `3` to load the Windows executable injection menu.
+
+![KSploit Windows exe Payload Injection](https://kdgwebsolutions.com/assets/img/windows-exe-payload-injection.png)
+
 ##### KSploit Mal-exe with Dialog:
 ![Dialog Error](https://kdgwebsolutions.com/assets/img/ksploit-with-dialog.png)
 
