@@ -23,7 +23,7 @@ chmod +x ksploit.sh
 echo 'export PATH="$PATH:/path/to/K-Sploit"' >> ~/.bashrc
 source ~/.bashrc
 ```
-> Replace `/path/to/K-Sploit` with the actual path to ksploit.sh (i.e., /home/user/git/K-Sploit)
+> Replace `/path/to/K-Sploit` with the actual path to ksploit.sh (i.e., `/home/user/git/K-Sploit`)
 >
 > if you use a different shell, modify `.bashrc` accordingly
 
