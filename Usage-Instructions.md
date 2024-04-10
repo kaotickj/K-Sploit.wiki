@@ -37,7 +37,7 @@ source ~/.bashrc
 
 - Press `enter` to continue
 
-![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu-1.png)
+![KSploit Main Splash Screen](https://kdgwebsolutions.com/assets/img/ksploit-main-menu.png)
 
 
 ***
@@ -50,7 +50,7 @@ source ~/.bashrc
 
 - Choose an option from the Listeners Menu
 
-![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu.png)
+![KSploit Listeners Menu](https://kdgwebsolutions.com/assets/img/listeners-menu-1.png)
 
 ***
 
