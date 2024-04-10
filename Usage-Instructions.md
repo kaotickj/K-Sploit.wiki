@@ -68,16 +68,6 @@ source ~/.bashrc
 ![KSploit Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-menu.png)
 
 
-
-***
-
-> ################################
->
-> Everything after this is placeholder text.
->
-> ################################
-
-
 ***
 
 ## Windows Executable Payload Injection
