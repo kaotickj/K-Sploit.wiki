@@ -3,3 +3,4 @@
 - [Usage Instructions](Usage-Instructions)
   - [Listeners](Listeners)
   - [Payloads](Payloads)
+  - [Windows exe Payload Injection](Windows-exe-Payload-Injection)
