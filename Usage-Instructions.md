@@ -18,6 +18,15 @@ You should get a result indicating which msf version is installed: if not, see s
 chmod +x ksploit.sh
 ```
 
+- (Optional) Add K-Sploit directory to PATH 
+```
+echo 'export PATH="$PATH:/path/to/K-Sploit"' >> ~/.bashrc
+source ~/.bashrc
+```
+> Replace `/path/to/K-Sploit` with the actual path to ksploit.sh (i.e., /home/user/git/K-Sploit)
+>
+> if you use a different shell, modify `.bashrc` accordingly
+
 - Run the script
 
 ```
