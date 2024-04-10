@@ -83,6 +83,17 @@ You should get a result indicating which msf version is installed: if not, see s
 - Press `4` to craft and deploy a Android Reverse TCP listener
 
 
+***
+
+> ################################
+>
+> Everything after this is placeholder text.
+>
+> ################################
+
+
+***
+
 ## Shells
 
 Use the shells menu to quickly and easily craft shell code and scripts. Choose from Bash, PERL, Ruby, PHP, Python, and Netcat options.
