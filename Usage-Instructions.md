@@ -5,7 +5,7 @@
 1. YOU MUST HAVE METASPLOIT FRAMEWORK INSTALLED TO USE THIS SCRIPT!!!
    (see https://github.com/rapid7/metasploit-framework)
 
-2. IF YOU DON'T KNOW IF YOU HAVE METASPLOIT FRAMEWORK INSTALLED RUN:
+2. If you don't know if you have metasploit installed, run:
 ```
 msfconsole --version
 ```
