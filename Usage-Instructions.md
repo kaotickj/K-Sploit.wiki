@@ -25,7 +25,7 @@ source ~/.bashrc
 ```
 > Replace `/path/to/K-Sploit` with the actual path to ksploit.sh (i.e., `/home/user/git/K-Sploit`)
 >
-> if you use a different shell, modify `'.bashrc'` in the commands above accordingly
+> if you use a different shell, modify `'.bashrc'` in the commands above accordingly. For example, if you use zsh, `'.bashrc'` should be replaced by `'.zshrc'` in the echo and source commands above.
 
 - Run the script
 
