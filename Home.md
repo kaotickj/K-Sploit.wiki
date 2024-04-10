@@ -1,4 +1,4 @@
-# KSploit
+# KSploit Documentation
 ## Contents
 - [Installation Instructions](Installation)
 - [Usage Instructions](Usage-Instructions)
