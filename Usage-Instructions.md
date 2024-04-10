@@ -82,8 +82,6 @@ You should get a result indicating which msf version is installed: if not, see s
 ### Android Reverse TCP Listener
 - Press `4` to craft and deploy a Android Reverse TCP listener
 
-### Netcat Listeners
-- Press `5` to craft and deploy a simple netcat listener
 
 ## Shells
 
