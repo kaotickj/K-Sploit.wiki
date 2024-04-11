@@ -33,7 +33,7 @@ You are presented with options:
  
 ![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-1.png)
 
-Use this payload with a windows/meterpreter/reverse_tcp listener
+Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
 
 ### Windows x64 Meterpreter Reverse TCP Payload
 - Choose option `2` to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
