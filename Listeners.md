@@ -25,6 +25,10 @@ Use the listeners menu to craft and quickly deploy metasploit listeners. Choose 
 
 ![KSploit Listeners Menu Windows Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-windows-listening.png)
 
+Use this listener with [Windows x86 Meterpreter Reverse TCP Payload](Payloads#Windows-x86-Meterpreter-Reverse-TCP-Payload)
+
+Use this listener with [Windows x64 Meterpreter Reverse TCP Payload](Payloads#Windows-x64-Meterpreter-Reverse-TCP-Payload)
+
 ## Linux Meterpreter Reverse TCP Listener
 - Press `2` to craft and deploy a Linux x64 Meterpreter Reverse TCP listener
 - Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
