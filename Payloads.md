@@ -113,7 +113,7 @@ Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux
 Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux-meterpreter-reverse-tcp-listener)
 
 
-## Mac-OSX Payload
+### Mac-OSX Payload
 - From the Main Payloads Menu, press `3` to load the Mac/OSX Payloads Options.
 - Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
 
