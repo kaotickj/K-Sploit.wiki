@@ -28,16 +28,30 @@ You are presented with options:
 ![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1.png)
 
 ### Windows x86 Meterpreter Reverse TCP Payload
+
 - From the Windows Payloads Menu, choose option `1` to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
 - Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
  
 ![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-1.png)
 
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-1-port.png)
+
 Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
+
 
 ### Windows x64 Meterpreter Reverse TCP Payload
 - Choose option `2` to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
+- Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
 
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2.png)
+
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2-port.png)
+
+Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
 
 ## Linux Payloads
 
