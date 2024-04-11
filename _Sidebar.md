@@ -1,10 +1,10 @@
 Table of Contents 
 ***
- [Home](Home) 
- 
- [Installation Instructions](Installation) 
+[Home](Home)
 
- [Usage Instructions](Usage-Instructions) 
+[Installation Instructions](Installation) 
+
+[Usage Instructions](Usage-Instructions) 
  - [Listeners](Listeners) 
  - [Payloads](Payloads) 
  - [Windows exe Payload Injection](Windows-exe-Payload-Injection) 
