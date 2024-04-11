@@ -12,6 +12,6 @@ KSploit is a user-friendly menu driven control panel designed to facilitate vari
 ## Features
 - Exploits, payloads, and listeners for Windows, Linux, Mac, and Android.
 - Listeners: Create and deploy Metasploit listeners quickly for Windows x86/x64, Linux x86/x64, Mac/OSX, and Android.
-- Payloads: Craft Metasploit payloads for meterpreter, Windows x86/x64, Linux x86/x64, Mac/OSX, Android, and Python.
+- Payloads: Craft Metasploit payloads for Windows x86/x64, Linux x86/x64, Mac/OSX, Android, and Python.
 - Windows Executable Payload Injection
 
