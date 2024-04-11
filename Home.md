@@ -6,6 +6,7 @@
   - [Payloads](Payloads)
   - [Listeners](Listeners)
   - [Windows exe Payload Injection](Windows-exe-Payload-Injection)
+  - [Persistence-Scripts](Persistence-Scripts)
 
 ## Overview
 KSploit is a user-friendly control panel designed to facilitate various Metasploit tasks, including generating listeners, payloads, and persistence scripts on the fly, deploying listeners, and suggesting payloads and exploits. It requires the Metasploit framework to function properly.
