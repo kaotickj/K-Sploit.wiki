@@ -22,17 +22,19 @@
 
 
 You are presented with options:
-1. Windows x86 Meterpreter Reverse TCP - (Rarely Encountered) Choose option `1` to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
-2. Windows x64 Meterpreter Reverse TCP - (Most Modern Windows Systems) Choose option `2` to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
+1. Windows x86 Meterpreter Reverse TCP - (Rarely Encountered) Choose [Option 1](#Windows-x86-Meterpreter-Reverse-TCP-Payload) to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
+2. Windows x64 Meterpreter Reverse TCP - (Most Modern Windows Systems) Choose [Option 2](#Windows-x64-Meterpreter-Reverse-TCP-Payload) to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
 
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1.png)
 
 ### Windows x86 Meterpreter Reverse TCP Payload
 - Choose option `1` to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
 
-![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-splash.png)
-
-
 Use this payload with a windows/meterpreter/reverse_tcp listener
+
+### Windows x64 Meterpreter Reverse TCP Payload
+- Choose option `2` to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
+
 
 ## Linux Payloads
 
