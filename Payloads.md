@@ -56,7 +56,7 @@ Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#win
 
 ![KSploit Windows x64 Payload Port](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2-port.png)
 
-- The script will generate a xor encoded windows/x64/meterpreter/reverse_tcp payload and save it as "shell.exe" in the working directory
+- The script will generate a xor encoded windows/x64/meterpreter/reverse_tcp payload and save it as "shell64.exe" in the working directory
 
 ![KSploit Windows x64 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2-generated.png)
 
