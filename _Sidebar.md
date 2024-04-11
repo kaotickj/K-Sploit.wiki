@@ -1,4 +1,4 @@
-| Table of Contents |
+| 📄 Table of Contents |
 | -------- |
 | [Home](Home)
 | [Installation Instructions](Installation) |
