@@ -67,6 +67,7 @@ source ~/.bashrc
 
 ![KSploit Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-menu.png)
 
+- [Payloads Instructions](Payloads)
 
 ***
 
