@@ -113,7 +113,22 @@ Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux
 Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux-meterpreter-reverse-tcp-listener)
 
 
-## Mac-OSX Payloads
+## Mac-OSX Payload
+- From the Main Payloads Menu, press `3` to load the Mac/OSX Payloads Options.
+- Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
+
+![KSploit Mac OSX Payload](https://kdgwebsolutions.com/assets/img/payloads-menu-3.png)
+
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Mac OSX Payload Port](https://kdgwebsolutions.com/assets/img/payloads-mac-osx-menu-3-port.png)
+
+- The script will generate a raw osx/x86/shell_reverse_tcp payload and save it as "shell.macho" in the working directory
+
+![KSploit Mac OSX x86 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-mac-osx-menu-3-generated.png)
+
+
+Use this payload with a [OSX Reverse TCP Listener](Listeners#osx-reverse-tcp-listener)
 
 ## Android Payloads
 
