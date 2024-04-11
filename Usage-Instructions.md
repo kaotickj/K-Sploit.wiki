@@ -59,7 +59,7 @@ source ~/.bashrc
 ***
 
 ## Payloads
-- Press `2` to load the Payloads Menu to quickly and easily craft metasploit payloads for a wide variety of targets (options for meterpreter, windows x86/x64, linux x86/x64, mac/osx, android, and python).  
+- Press `2` to load the Payloads Menu to quickly and easily craft metasploit payloads for a wide variety of targets (options for windows x86/x64, linux x86/x64, mac/osx, android, and python).  
 
 - Press `enter` to continue.
 
