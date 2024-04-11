@@ -5,15 +5,38 @@
 
 ![KSploit Payloads Splash Screen](https://kdgwebsolutions.com/assets/img/payloads-splash.png)
 
-- Choose an option from the Payloads Menu
+- Choose an option from the Payloads Menu :
+1. Windows Payloads - Choose [Option 1](#Windows-Payloads) for Meterpreter payloads (exe) for Windows x86 and x64
+2. Linux Payloads - Choose [Option 2](#Linux-Payloads) for Meterpreter payloads (elf) for Linux x86 and x64
+3. Mac/OSX Reverse TCP - Choose [Option 3](#Mac-OSX-Payloads) for Meterpreter payload (macho) for Mac/OSX
+4. Android Meterpreter Reverse TCP - Choose [Option 4](#Android-Payloads) for Meterpreter payload (apk) for Android
+5. Unix Reverse Python - Choose [Option 5](#Python-Payloads) for Meterpreter payload (python) for systems running python
 
 ![KSploit Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-menu.png)
 
 ## Windows Payloads
+- Press `1` to load the Windows Payloads Menu.
+- Press `enter` to continue.
+
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-splash.png)
+
+
+You are presented with options:
+1. Windows x86 Meterpreter Reverse TCP - (Rarely Encountered) Choose option `1` to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
+2. Windows x64 Meterpreter Reverse TCP - (Most Modern Windows Systems) Choose option `2` to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
+
+
+### Windows x86 Meterpreter Reverse TCP Payload
+- Choose option `1` to craft a windows x86 (32 bit) meterpreter reverse tcp payload.
+
+![KSploit Windows Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-windows-splash.png)
+
+
+Use this payload with a windows/meterpreter/reverse_tcp listener
 
 ## Linux Payloads
 
-## Mac/OSX Payloads
+## Mac-OSX Payloads
 
 ## Android Payloads
 
