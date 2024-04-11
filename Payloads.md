@@ -64,6 +64,54 @@ Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#win
 Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
 
 ## Linux Payloads
+- From the Main Payloads Menu, press `2` to load the Linux Payloads Menu.
+- Press `enter` to continue.
+
+![KSploit Linux Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-linux-splash.png)
+
+
+You are presented with options:
+1. Linux x86 Meterpreter Reverse TCP - Choose [Option 1](#Linux-x86-Meterpreter-Reverse-TCP-Payload) to craft a linux x86 (32 bit) meterpreter reverse tcp payload.
+2. Linux x64 Meterpreter Reverse TCP - Choose [Option 2](#Linux-x64-Meterpreter-Reverse-TCP-Payload) to craft a windows x64 (64 bit) meterpreter reverse tcp payload.
+
+![KSploit Linux Payloads Menu](https://kdgwebsolutions.com/assets/img/payloads-menu-2.png)
+
+### Linux x86 Meterpreter Reverse TCP Payload
+
+- From the Linux Payloads Menu, choose option `1` to craft a linux x86 (32 bit) meterpreter reverse tcp payload.
+- Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
+ 
+![KSploit Linux x86 Payload](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-1.png)
+
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Linux x86 Payload Port](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-1-port.png)
+
+- The script will generate a raw linux/meterpreter/reverse_tcp payload and save it as "shell.elf" in the working directory
+
+![KSploit Linux x86 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-1-generated.png)
+
+
+Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux-meterpreter-reverse-tcp-listener)
+
+
+### Linux x64 Meterpreter Reverse TCP Payload
+- Choose option `2` to craft a linux x64 (64 bit) meterpreter reverse tcp payload.
+- Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
+
+![KSploit Linux x64 Payload](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-2.png)
+
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Linux x64 Payload Port](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-2-port.png)
+
+- The script will generate a raw linux/x64/meterpreter/reverse_tcp payload and save it as "shell64.elf" in the working directory
+
+![KSploit Linux x64 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-linux-menu-2-2-generated.png)
+
+
+Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux-meterpreter-reverse-tcp-listener)
+
 
 ## Mac-OSX Payloads
 
