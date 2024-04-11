@@ -3,9 +3,11 @@
 
 # Using KSploit
 1. YOU MUST HAVE METASPLOIT FRAMEWORK INSTALLED TO USE THIS SCRIPT!!!
-   (see https://github.com/rapid7/metasploit-framework for install instructions)
+   - Metasploit is preinstalled in kali linux by default, but, if you do not have it for some reason, run: `sudo apt update && sudo apt install -y metasploit-framework`
+    - For distros other than Kali Linux, see https://github.com/rapid7/metasploit-framework for install instructions
 
 2. If you don't know if you have metasploit installed, run:
+
 ```
 msfconsole --version
 ```
