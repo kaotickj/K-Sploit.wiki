@@ -38,6 +38,11 @@ You are presented with options:
 
 ![KSploit Windows x86 Payload Port](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-1-port.png)
 
+- The script will generate a shikata ga nai encoded windows/meterpreter/reverse_tcp payload and save it as "shell.exe" in the working directory
+
+![KSploit Windows x86 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-1-generated.png)
+
+
 Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
 
 
@@ -50,6 +55,11 @@ Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#win
 - Enter the target port on the attacker machine, i.e.: `4444`
 
 ![KSploit Windows x64 Payload Port](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2-port.png)
+
+- The script will generate a xor encoded windows/x64/meterpreter/reverse_tcp payload and save it as "shell.exe" in the working directory
+
+![KSploit Windows x64 Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-windows-menu-1-2-generated.png)
+
 
 Use this payload with a [Windows Meterpreter Reverse TCP listener](Listeners#windows-meterpreter-reverse-tcp-listener)
 
