@@ -4,6 +4,7 @@
 - [Usage Instructions](Usage-Instructions)
   - [Listeners Usage](Listeners)
   - [Payloads Usage](Payloads)
+  - [Persistence Scripts Usage](Persistence-Scripts)
   - [Windows exe Payload Injection Usage](Windows-exe-Payload-Injection)
 
 ## Overview
