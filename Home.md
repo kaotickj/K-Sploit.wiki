@@ -17,4 +17,4 @@ KSploit is a user-friendly menu driven control panel designed to facilitate vari
 
 ## 
 Demo:
-![KSploit Demo Video](https://kdgwebsolutions.com/assets/img/ksploit-use.mp4)
+[KSploit Demo Video](https://www.youtube.com/watch?v=3GuhybArSQQ)
