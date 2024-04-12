@@ -15,3 +15,6 @@ KSploit is a user-friendly menu driven control panel designed to facilitate vari
 - Payloads: Craft Metasploit payloads for Windows x86/x64, Linux x86/x64, Mac/OSX, Android, and Python.
 - Windows Executable Payload Injection
 
+## 
+Demo:
+![KSploit Demo Video](https://kdgwebsolutions.com/assets/img/ksploit-use.mp4)
