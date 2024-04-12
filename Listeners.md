@@ -43,7 +43,7 @@ Use this listener with [Windows x64 Meterpreter Reverse TCP Payload](Payloads#Wi
 
 ![KSploit Listeners Menu Linux Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-listening.png)
 
-Use this listener with [Linux x66 Meterpreter Reverse TCP Payload](Payloads#linux-x86-meterpreter-reverse-tcp-payload)
+Use this listener with [Linux x86 Meterpreter Reverse TCP Payload](Payloads#linux-x86-meterpreter-reverse-tcp-payload)
 
 Use this listener with [Linux x64 Meterpreter Reverse TCP Payload](Payloads#linux-x64-meterpreter-reverse-tcp-payload)
 
@@ -61,6 +61,8 @@ Use this listener with [Linux x64 Meterpreter Reverse TCP Payload](Payloads#linu
 
 ![KSploit Listeners Menu OSX Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-osx-listening.png)
 
+Use this listener with [Mac OSX Reverse TCP Payload](Payloads#mac-osx-payload)
+
 ## Android Reverse TCP Listener
 - Press `4` to craft and deploy a Android Reverse TCP listener
 - Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
@@ -75,3 +77,4 @@ Use this listener with [Linux x64 Meterpreter Reverse TCP Payload](Payloads#linu
 
 ![KSploit Listeners Menu Android Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-android-listening.png)
 
+Use this listener with [Android Reverse TCP Payload](Payloads#android-payload)
