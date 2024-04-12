@@ -43,6 +43,10 @@ Use this listener with [Windows x64 Meterpreter Reverse TCP Payload](Payloads#Wi
 
 ![KSploit Listeners Menu Linux Listening](https://kdgwebsolutions.com/assets/img/listeners-menu-linux-listening.png)
 
+Use this listener with [Linux x66 Meterpreter Reverse TCP Payload](Payloads#linux-x86-meterpreter-reverse-tcp-payload)
+
+Use this listener with [Linux x64 Meterpreter Reverse TCP Payload](Payloads#linux-x64-meterpreter-reverse-tcp-payload)
+
 ## OSX Reverse TCP Listener
 - Press `3` to craft and deploy an OSX Meterpreter Reverse TCP listener
 - Enter the attacker ip (probably one of the 'current adapter address(es)' shown on screen)
