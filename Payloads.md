@@ -131,5 +131,21 @@ Use this payload with a [Linux Meterpreter Reverse TCP listener](Listeners#linux
 Use this payload with a [OSX Reverse TCP Listener](Listeners#osx-reverse-tcp-listener)
 
 ## Android Payload
+- From the Main Payloads Menu, press `4` to load the Android Payload Options.
+- Enter the attacker ip address (probably in the "current adapter addresses" displayed on your screen)
+
+![KSploit Android Payload](https://kdgwebsolutions.com/assets/img/payloads-android-menu-4.png)
+
+- Enter the target port on the attacker machine, i.e.: `4444`
+
+![KSploit Android Payload Port](https://kdgwebsolutions.com/assets/img/payloads-android-menu-4-port.png)
+
+- The script will generate an android/meterpreter/reverse_tcp payload and save it as "shell.apk" in the working directory
+
+![KSploit Android Payload Generated](https://kdgwebsolutions.com/assets/img/payloads-android-menu-4-generated.png)
+
+
+Use this payload with an [Android Meterpreter Reverse TCP Listener](Listeners#android-reverse-tcp-listener)
+
 
 ## Python Payload
