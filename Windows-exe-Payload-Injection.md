@@ -46,3 +46,4 @@ If you have dialog installed, you will instead be presented with the open file d
 
  - That's it! Your Payload injected Windows exe is ready to use.
 
+Use this with a [Windows x64 Meterpreter Reverse TCP Listener](Listeners#windows-meterpreter-reverse-tcp-listener)
