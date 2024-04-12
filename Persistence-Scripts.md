@@ -12,9 +12,9 @@ You are presented with options:
 | 🤖 2. Android Persistence Script. |
 | 🚪 q. Quit to the main menu. |
 
-Choose [Option 1](Windows-x64-Persistence-Script) to craft a Windows x64 persistence script
+Choose [Option 1](#Windows-x64-Persistence-Script) to craft a Windows x64 persistence script
 
-Choose [Option 2](Android-Persistence-Script) to craft an Android persistence script
+Choose [Option 2](#Android-Persistence-Script) to craft an Android persistence script
 
 ## Windows x64 Persistence Script
 - From the persistence menu, press `1` to craft a Windows x64 persistence script
