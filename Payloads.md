@@ -147,5 +147,3 @@ Use this payload with a [OSX Reverse TCP Listener](Listeners#osx-reverse-tcp-lis
 
 Use this payload with an [Android Meterpreter Reverse TCP Listener](Listeners#android-reverse-tcp-listener)
 
-
-## Python Payload
